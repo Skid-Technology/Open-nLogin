@@ -1,3 +1,5 @@
+<p align="center">https://discord.gg/skid-solutions/</p>
+
 <h1 align="center">nLogin (Premium) Open Source</h1>
 
 ---
